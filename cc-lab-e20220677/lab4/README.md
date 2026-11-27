@@ -6,21 +6,21 @@
 * Date completed: 6 Nov 2026
 
 ## Part 1: VPC and internet gateway
-![VPC](images/01-vpc.jpg)
-![Internet gateway](images/02-internet-gateway.jpg)
+![VPC](images/01-vpc.png)
+![Internet gateway](images/02-internet-gateway.png)
 
 ## Part 2: Public subnet
-![Public subnet](images/03-public-subnet.jpg)
-![Public route table](images/04-public-route-table.jpg)
-![EC2 in public subnet](images/05-ec2-public.jpg)
-![Test public](images/06-test-public.jpg)
+![Public subnet](images/03-public-subnet.png)
+![Public route table](images/04-public-route-table.png)
+![EC2 in public subnet](images/05-ec2-public.png)
+![Test public](images/06-test-public.png)
 
 ## Part 3: Private subnet
-![Private subnet](images/07-private-subnet.jpg)
-![NAT gateway](images/08-nat-gateway.jpg)
-![Private route table](images/09-private-route-table.jpg)
-![EC2 in private subnet](images/10-ec2-private.jpg)
-![Test private](images/11-test-private.jpg)
+![Private subnet](images/07-private-subnet.png)
+![NAT gateway](images/08-nat-gateway.png)
+![Private route table](images/09-private-route-table.png)
+![EC2 in private subnet](images/10-ec2-private.png)
+![Test private](images/11-test-private.png)
 
 ## Problems and how I solved them
 * The NAT gateway form offered a new "Regional" mode. I chose "Zonal" so the NAT gateway sits in lab4-public-subnet, as the lab describes.

@@ -7,23 +7,23 @@
 * Date completed: 20 Nov 2026
 
 ## 1. Bucket
-![Bucket](images/01-bucket.jpg)
+![Bucket](images/01-bucket.png)
 
 ## 2. Object ownership
-![Object ownership](images/02-object-ownership.jpg)
+![Object ownership](images/02-object-ownership.png)
 
 ## 3. Public access policy
-![Bucket policy](images/03a-bucket-policy.jpg)
-![Public object](images/03b-public-object.jpg)
-![Private object](images/03c-private-object.jpg)
+![Bucket policy](images/03a-bucket-policy.png)
+![Public object](images/03b-public-object.png)
+![Private object](images/03c-private-object.png)
 
 My policy is in [bucket-policy.json](bucket-policy.json). The line that limits public access to the `public/` folder is `"Resource": "arn:aws:s3:::clab-datastore-661172118592/public/*"`. The policy gives `s3:GetObject` to everyone only for keys that begin with `public/`, so the root and every other prefix stay private.
 
 ## 4. Versioning
-![Versioning](images/04-versioning.jpg)
+![Versioning](images/04-versioning.png)
 
 ## 5. Lifecycle rule
-![Lifecycle rule](images/05-lifecycle.jpg)
+![Lifecycle rule](images/05-lifecycle.png)
 
 ## Questions
 

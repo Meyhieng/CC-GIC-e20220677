@@ -8,37 +8,37 @@
 ## Part 2.1: Amazon S3
 
 ### Bucket list
-![Bucket list](images/01-s3-bucket-list.jpg)
+![Bucket list](images/01-s3-bucket-list.png)
 
 ### Uploaded files
-![Uploaded files](images/02-s3-objects.jpg)
+![Uploaded files](images/02-s3-objects.png)
 
 ### Static website
-![Static website](images/03-s3-website.jpg)
+![Static website](images/03-s3-website.png)
 
 ## Part 2.2: Amazon EBS
 
 ### Volumes page
-![Volumes page](images/04-ebs-volumes.jpg)
+![Volumes page](images/04-ebs-volumes.png)
 
 ### Attached volume (lsblk)
-![lsblk](images/05-ebs-lsblk.jpg)
+![lsblk](images/05-ebs-lsblk.png)
 
 Which device name did your volume get? `nvme1n1`, because the instances are t3 instances and EBS volumes appear as NVMe devices (the root volume is `nvme0n1`).
 
 ### File read on instance-2
-![File read on instance-2](images/06-ebs-second-instance.jpg)
+![File read on instance-2](images/06-ebs-second-instance.png)
 
 ## Part 2.3: Amazon EFS
 
 ### File system and mount targets
-![File system and mount targets](images/07-efs-file-system.jpg)
+![File system and mount targets](images/07-efs-file-system.png)
 
 ### File created on instance-1
-![File created on instance-1](images/08-efs-write.jpg)
+![File created on instance-1](images/08-efs-write.png)
 
 ### File listed on instance-3
-![File listed on instance-3](images/09-efs-read.jpg)
+![File listed on instance-3](images/09-efs-read.png)
 
 ## Questions
 
@@ -63,7 +63,7 @@ Which device name did your volume get? `nvme1n1`, because the instances are t3 i
 * My instances were launched with Amazon Linux 2023 instead of Ubuntu 24.04. The EBS commands are the same, but the EFS client was installed with `sudo dnf install -y amazon-efs-utils` instead of being built from source with `apt-get` and Rust. The updated Task 9 commands of the lab apply to Ubuntu.
 * The `mount` command failed with "Failed to resolve" because I typed the placeholder `<fs-id>`, and then a made-up ID. I fixed it by copying the real file system ID from the EFS console, and checking that the mount targets were Available.
 * On t3 instances the new disk was `nvme1n1`, not `xvdf`, so I used the device name shown by `lsblk`.
-* My screenshots are saved as `.jpg` files instead of `.png`.
+* My screenshots are saved as `.png` files.
 
 ## AI note
 An AI tool told me that the `<fs-id>` in the lab was only a placeholder to replace with my own file system ID, and that the "Failed to resolve" error meant the ID was wrong. I checked this by copying the ID from the EFS console (`fs-04cae4ce09f190fd0`), after which the mount worked.
