@@ -21,7 +21,7 @@
 
 ## 3. S3 Bucket
 
-My `clab-imagestore-...` bucket with Block all public access turned off and the bucket policy visible.
+My `clab-imagestore-661172118592` bucket with Block all public access turned off and the bucket policy visible.
 
 ![S3 bucket permissions](images/03-s3-bucket.png)
 
