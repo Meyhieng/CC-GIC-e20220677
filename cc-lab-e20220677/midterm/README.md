@@ -3,7 +3,7 @@
 - **Student name:** SAN Meyhieng
 - **Student ID:** e20220677
 - **Learner Lab user name:** SAN_MEYHIENG
-- **Date completed:** 04 Saturday 2026
+- **Date completed:** 04 Friday 2026
 
 ## 1. VPC, Route Tables & DB Subnet Group
 ![shop-vpc subnets and the private route table](images/01-shop-vpc-db-routes.png)
